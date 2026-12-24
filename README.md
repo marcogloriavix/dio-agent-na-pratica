@@ -148,25 +148,60 @@ Esse ritmo de cerca de 2 unidades por dia (seg–sex) parece possível na sua ro
 
 Caminho recomendado
 
-Inteligência Artificial Aplicada a Negócios
-(Se você ainda não concluiu a Formação de base Inteligência Artificial na Prática, vale começar por ela primeiro para ganhar método no uso da IA — e logo depois entrar nesse caminho.)
+# Carreira AI Builder — DIO
 
-Por que combina com você
-Você quer tirar uma ideia do papel: essa Formação é focada justamente em transformar uma ideia em um produto digital real, sem se perder em setup complexo.
-Seu nível é o básico dos básicos em programação: ela foi pensada para construir sem precisar programar do zero, usando vibe coding (criar o app descrevendo o que você quer em linguagem natural) no Lovable, conectado a automações no n8n.
-Combina com o seu projeto de finanças + educador financeiro: você consegue prototipar telas (como registro de gastos ou metas) no Lovable e, com o n8n, automatizar fluxos de apoio — por exemplo, resumos ou lembretes educativos.
+Guia estruturado com a visão geral, metodologia e as formações que compõem a trilha **AI Builder** na [DIO](https://www.dio.me/careers/ai-builder).
 
-(Os outros dois caminhos — Desenvolvimento de SaaS com IA e Claude Code e Formação Avançada em Orquestração de Agentes de IA — exigem mais bagagem de código, então fazem mais sentido como um próximo passo no futuro, se você quiser aprofundar a parte técnica.)
+---
 
-O que você vai construir
+## Visão Geral
+O profissional **AI Builder** utiliza Inteligência Artificial de forma aplicada para tirar ideias do papel — criando produtos digitais, fluxos automatizados, aplicações SaaS e sistemas multiagentes sem depender apenas de desenvolvimento tradicional.
 
-Um produto digital feito com vibe coding no Lovable, conectado a automações no n8n — uma ótima base para tirar do papel a primeira versão do seu app de finanças pessoais.
+### Metodologia de Trabalho (3 Pilares)
+1. **Pedir:** Estruturar prompts, contexto e instruções claras para extrair resultados precisos dos modelos.
+2. **Conferir:** Revisar, validar e testar criticamente as entregas geradas pela IA.
+3. **Construir:** Integrar ferramentas, APIs, código ou plataformas *no-code/low-code* para colocar a solução em produção.
 
-Antes de começar
-Não há pré-requisito técnico pesado. Ajuda apenas chegar com uma ideia simples do primeiro problema que o seu app vai resolver (por exemplo: anotar despesas do mês ou dar dicas rápidas de organização).
-As Formações fazem parte dos planos DIO PRO e DIO Global — você pode conferir os detalhes de acesso em dio.me/planos e confirmar a disponibilidade atual na DIO.
+---
 
-A decisão final é sempre sua! Você já concluiu a Inteligência Artificial na Prática, ou quer que eu monte um plano de estudos começando por ela (ou direto pela Inteligência Artificial Aplicada a Negócios)?
+## Estrutura da Trilha (Formações)
+A jornada é dividida em **1 formação fundamental (base)** e **3 trilhas de especialização independentes**, escolhidas conforme seu nível técnico e objetivo:
+
+### 1. Base Obrigatória (Nível Iniciante)
+* **IA na Prática** — [Página do curso](https://dio.me)
+  * **Público:** Qualquer pessoa, mesmo sem experiência prévia com IA.
+  * **Conteúdo:** Funcionamento de LLMs, diferença entre chatbots, copilotos e agentes, e engenharia de prompt estruturada.
+  * **Entrega:** Plano estratégico de estudos e carreira criado com apoio do *DIO Agent*.
+
+### 2. Trilhas de Especialização (Escolha conforme seu perfil)
+
+* **IA para Negócios** (Nível Básico · Sem código) — [Página do curso](https://dio.me)
+  * **Público:** Empreendedores e profissionais que desejam criar soluções sem programar.
+  * **Stack:** Lovable (*Vibe Coding*) e n8n.
+  * **Entrega:** Produto digital funcional integrado a fluxos de automação operacional.
+
+* **SaaS com Claude Code** (Nível Intermediário · Dev) — [Página do curso](https://dio.me)
+  * **Público:** Desenvolvedores ou estudantes com noções de lógica que querem acelerar entregas de software.
+  * **Stack:** Claude Code, TypeScript, Next.js e Supabase.
+  * **Entrega:** Aplicação SaaS completa publicada a partir de especificações técnicas.
+
+* **Orquestração de Agentes** (Nível Avançado · Técnico) — [Página do curso](https://dio.me)
+  * **Público:** Profissionais técnicos com base em Python focados em automação complexa.
+  * **Stack:** LangGraph, Python, Claude Code e MCP (*Model Context Protocol*).
+  * **Entrega:** Time de agentes autônomos com supervisão humana automatizando um processo real de negócio.
+
+---
+
+## Tecnologias Abordadas
+* **Criação e Vibe Coding:** Lovable, Claude Code
+* **Agentes e Orquestração:** LangChain, LangGraph, MCP, n8n
+* **Desenvolvimento e Dados:** Python, TypeScript, Next.js, Supabase, Engenharia de Prompt
+
+---
+
+## Requisitos e Acesso
+* **Assinatura:** Disponível nos planos **DIO PRO** e **DIO Global** (detalhes em [Planos DIO](https://dio.me)).
+* **Certificação:** Cada formação emite certificado individual após a conclusão dos módulos e entrega dos projetos práticos no GitHub.
 
 poderia me mostrar de forma mais visual minhas possibilidades na Carreira Ai builder na DIO ?
 
