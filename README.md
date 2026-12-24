@@ -95,7 +95,8 @@ Objetivo: [tirar uma ideia do papel].
 
 
 ### Planejar
-Resumo do seu plano
+#####Resumo do seu plano  -Inglês 
+
 Trilha na DIO: English4Tech (trilha completa com o Speaking Practice Kit + 12 módulos, cada um com 5 unidades e 1 Questionário de Revisão)
 O que falta concluir: 2 aulas do Speaking Practice Kit (0/2) + 60 unidades + 12 questionários = 74 itens
 Seu perfil: Nível intermediário
@@ -104,32 +105,42 @@ Ritmo estimado: como a página não informa a carga horária exata de cada aula,
 
 Como os módulos de 1 a 12 aparecem com cadeado na página, eles provavelmente vão sendo liberados na ordem em que você avança — começando pelo Speaking Practice Kit ou pelo Módulo 1.
 
-Cronograma de 8 semanas (real e equilibrado)
-Semana	Conteúdo real da trilha	Itens
-Semana 1 (5h)	Speaking Practice Kit (2 aulas) + Módulo 1 – Preparando-se Para Uma Oportunidade Internacional (Unid. 1–5 + Questionário) + Módulo 2 (Unid. 1–2)	10
-Semana 2 (5h)	Módulo 2 – Conhecendo Empresas E Oportunidades Internacionais (Unid. 3–5 + Questionário) + Módulo 3 – Desenvolvendo A Sua Rede De Contatos Profissionais (Unid. 1–5 + Questionário)	10
-Semana 3 (5h)	Módulo 4 – Participando Da Sua Primeira Entrevista Internacional (Unid. 1–5 + Questionário) + Módulo 5 (Unid. 1–3)	9
-Semana 4 (5h)	Módulo 5 – Conquistando Uma Oportunidade De Emprego Em Outro País (Unid. 4–5 + Questionário) + Módulo 6 – Processos Anteriores À Mudança De País (Unid. 1–5 + Questionário)	9
-Semana 5 (5h)	Módulo 7 – Explorando E Ambientando-se No Novo País (Unid. 1–5 + Questionário) + Módulo 8 (Unid. 1–3)	9
-Semana 6 (5h)	Módulo 8 – Trabalhando Em Uma Nova Equipe (Unid. 4–5 + Questionário) + Módulo 9 – Participando De Uma Sessão De Brainstorming (Unid. 1–5 + Questionário)	9
-Semana 7 (5h)	Módulo 10 – Participando Da Planning Da Sprint (Unid. 1–5 + Questionário) + Módulo 11 (Unid. 1–3)	9
-Semana 8 (5h)	Módulo 11 – Participando De Uma Daily Meeting (Unid. 4–5 + Questionário) + Módulo 12 – Participando Da Review E Retrospectiva Da Sprint (Unid. 1–5 + Questionário)	9
-Como aproveitar cada sessão de 1 hora (nível intermediário)
-40 min: faça as 2 unidades (ou 1 unidade + o Questionário de Revisão) do dia na plataforma.
-15 min: pratique speaking e writing em cima do tema — por exemplo, fale em voz alta (ou escreva um parágrafo curto) respondendo ao cenário da unidade (apresentação, cover letter, coding interview, daily, etc.).
-5 min: anote de 3 a 5 expressões-chave do dia para revisar no dia seguinte.
 
-(Os Módulos 4 e 11 têm temas ótimos para treinar em voz alta: Coding Interview, Pair Coding Interview e as Dailies.)
+# Cronograma de 8 semanas (real e equilibrado)
 
-Marcos de progresso
-Fim da Semana 2 (25%): Speaking Practice Kit + Módulos 1 a 3 concluídos (apresentação, networking, application, cover letter e LinkedIn).
-Fim da Semana 4 (50%): Módulos 4 a 6 concluídos (metade da trilha! Entrevistas, testes de proficiência, visto e pré-mudança).
-Fim da Semana 6 (75%): Módulos 7 a 9 concluídos (ambientação, trabalho na squad e brainstorming).
-Fim da Semana 8 (100%): Módulos 10 a 12 concluídos (ciclo ágil completo: Planning, Daily, Review e Retrospective).
+| Semana | Conteúdo real da trilha | Itens |
+| :--- | :--- | :---: |
+| Semana 1 (5h) | Speaking Practice Kit (2 aulas) + Módulo 1 – Preparando-se Para Uma Oportunidade Internacional (Unid. 1–5 + Questionário) + Módulo 2 (Unid. 1–2) | 10 |
+| Semana 2 (5h) | Módulo 2 – Conhecendo Empresas E Oportunidades Internacionais (Unid. 3–5 + Questionário) + Módulo 3 – Desenvolvendo A Sua Rede De Contatos Profissionais (Unid. 1–5 + Questionário) | 10 |
+| Semana 3 (5h) | Módulo 4 – Participando Da Sua Primeira Entrevista Internacional (Unid. 1–5 + Questionário) + Módulo 5 (Unid. 1–3) | 9 |
+| Semana 4 (5h) | Módulo 5 – Conquistando Uma Oportunidade De Emprego Em Outro País (Unid. 4–5 + Questionário) + Módulo 6 – Processos Anteriores À Mudança De País (Unid. 1–5 + Questionário) | 9 |
+| Semana 5 (5h) | Módulo 7 – Explorando E Ambientando-se No Novo País (Unid. 1–5 + Questionário) + Módulo 8 (Unid. 1–3) | 9 |
+| Semana 6 (5h) | Módulo 8 – Trabalhando Em Uma Nova Equipe (Unid. 4–5 + Questionário) + Módulo 9 – Participando De Uma Sessão De Brainstorming (Unid. 1–5 + Questionário) | 9 |
+| Semana 7 (5h) | Módulo 10 – Participando Da Planning Da Sprint (Unid. 1–5 + Questionário) + Módulo 11 (Unid. 1–3) | 9 |
+| Semana 8 (5h) | Módulo 11 – Participando De Uma Daily Meeting (Unid. 4–5 + Questionário) + Módulo 12 – Participando Da Review E Retrospectiva Da Sprint (Unid. 1–5 + Questionário) | 9 |
+
+## Como aproveitar cada sessão de 1 hora (nível intermediário)
+
+- **40 min:** faça as 2 unidades (ou 1 unidade + o Questionário de Revisão) do dia na plataforma.
+- **15 min:** pratique speaking e writing em cima do tema — por exemplo, fale em voz alta (ou escreva um parágrafo curto) respondendo ao cenário da unidade (apresentação, cover letter, coding interview, daily, etc.).
+- **5 min:** anote de 3 a 5 expressões-chave do dia para revisar no dia seguinte.
+
+> *(Os Módulos 4 e 11 têm temas ótimos para treinar em voz alta: Coding Interview, Pair Coding Interview e as Dailies.)*
+
+## Marcos de progresso
+
+| Marco | Progresso | Conteúdo concluído |
+| :--- | :---: | :--- |
+| Fim da Semana 2 | **25%** | Speaking Practice Kit + Módulos 1 a 3 concluídos (apresentação, networking, application, cover letter e LinkedIn). |
+| Fim da Semana 4 | **50%** | Módulos 4 a 6 concluídos (metade da trilha! Entrevistas, testes de proficiência, visto e pré-mudança). |
+| Fim da Semana 6 | **75%** | Módulos 7 a 9 concluídos (ambientação, trabalho na squad e brainstorming). |
+| Fim da Semana 8 | **100%** | Módulos 10 a 12 concluídos (ciclo ágil completo: Planning, Daily, Review e Retrospective). |
+
 
 Dica para manter a constância: se quiser um empurrãozinho para não falhar nos dias úteis, vale cadastrar essa rotina na ferramenta Meta de Estudo da DIO (definir os dias e o tempo diário para acompanhar seu progresso e receber lembretes por e-mail).
 
 Esse ritmo de cerca de 2 unidades por dia (seg–sex) parece possível na sua rotina ou você prefere ajustar alguma semana?
+
 
 <img width="568" height="387" alt="image" src="https://github.com/user-attachments/assets/13839829-f335-47af-a8be-44031b74741d" />
 
@@ -160,6 +171,10 @@ A decisão final é sempre sua! Você já concluiu a Inteligência Artificial na
 poderia me mostrar de forma mais visual minhas possibilidades na Carreira Ai builder na DIO ?
 
 Montei um mapa interativo das Formações da Carreira AI Builder — é só clicar em cada uma para comparar nível, pré-requisitos e como ela se conecta ao seu app de finanças pessoais:
+
+<img width="782" height="505" alt="image" src="https://github.com/user-attachments/assets/13bd028f-911b-430f-8ae4-24153aaa7525" />
+
+
 
 Você também pode abrir o mapa direto em ai_builder_paths.html.
 
